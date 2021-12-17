@@ -1,5 +1,3 @@
-# Protocol Structure
-
 The command and control protocol is ASCII-only and has three distinct packet types:
 
  - `_associate`
